@@ -3,28 +3,36 @@ import { createTheme } from '@mui/material/styles';
 const theme = createTheme({
   palette: {
     mode: 'light',
-    primary: { main: '#0B4F3C', light: '#0E6E52', dark: '#082F23', contrastText: '#fff' },
-    secondary: { main: '#0B5A8A', light: '#1E88C7', dark: '#073A59', contrastText: '#fff' },
-    background: { default: '#F4F7F6', paper: '#FFFFFF' },
-    text: { primary: '#1B2A26', secondary: '#5A6B66' },
+    primary: { main: '#1E7A3E', light: '#3f9a52', dark: '#103a22', contrastText: '#fff' },
+    secondary: { main: '#C0553A', light: '#d97656', dark: '#8a3e28', contrastText: '#fff' },
+    accent: { main: '#A3E635', dark: '#12351f' },
+    background: { default: '#F4F0E4', paper: '#FFFFFF' },
+    text: { primary: '#17301F', secondary: '#56655a' },
   },
   typography: {
-    fontFamily: "'Inter', 'Roboto', sans-serif",
-    h1: { fontWeight: 800 },
-    h2: { fontWeight: 800 },
-    h3: { fontWeight: 800 },
-    h4: { fontWeight: 700 },
-    button: { textTransform: 'none', fontWeight: 600 },
+    fontFamily: "'Nunito Sans', sans-serif",
+    h1: { fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800 },
+    h2: { fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800 },
+    h3: { fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800 },
+    h4: { fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800 },
+    h5: { fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 700 },
+    h6: { fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 700 },
+    button: { textTransform: 'none', fontWeight: 800 },
   },
-  shape: { borderRadius: 16 },
+  shape: { borderRadius: 18 },
   components: {
     MuiCard: {
       styleOverrides: {
-        root: { boxShadow: '0 4px 20px rgba(15,40,35,0.07)' },
+        root: { boxShadow: '0 18px 40px -34px rgba(20,50,30,0.5)' },
       },
     },
     MuiChip: {
-      styleOverrides: { root: { fontWeight: 600 } },
+      styleOverrides: { root: { fontWeight: 700 } },
+    },
+    MuiButton: {
+      styleOverrides: {
+        root: { borderRadius: 999 },
+      },
     },
   },
 });

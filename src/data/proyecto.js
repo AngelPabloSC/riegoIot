@@ -27,8 +27,8 @@ export const PROTOCOLOS = [
 ];
 
 export const METRICAS = [
-  { valor: '213.55 ms', label: 'Latencia HTTP promedio', detalle: 'mín. 195 ms · máx. 242 ms' },
-  { valor: '5 min', label: 'Frecuencia de muestreo', detalle: 'Lecturas periódicas por nodo' },
+  { valor: '213.55 ms', count: 213.55, decimals: 2, suffix: ' ms', label: 'Latencia HTTP promedio', detalle: 'mín. 195 ms · máx. 242 ms' },
+  { valor: '5 min', count: 5, decimals: 0, suffix: ' min', label: 'Frecuencia de muestreo', detalle: 'Lecturas periódicas por nodo' },
   { valor: 'Nivel 3', label: 'Arquitectura IoT', detalle: 'Decisión delegada a la nube' },
   { valor: '2 + 2', label: 'Nodos y sensores', detalle: '2 ESP32 · 2 sensores capacitivos v1.2' },
 ];
@@ -39,3 +39,21 @@ export const COMANDOS_BOT = [
   { comando: '/open', resultado: 'Válvula ABIERTA', desc: 'Fuerza la apertura manual de la electroválvula, saltando la evaluación automática.' },
   { comando: '/close', resultado: 'Válvula CERRADA', desc: 'Fuerza el cierre manual de la electroválvula de forma inmediata.' },
 ];
+
+export const COMO_FUNCIONA = [
+  { paso: 'Paso 1', img: '/assets/paso1-sensor.jpg', titulo: 'Miden la humedad', desc: 'Los sensores enterrados revisan la tierra cada 5 minutos.' },
+  { paso: 'Paso 2', img: '/assets/paso2-valvula.jpg', titulo: 'Deciden cuándo regar', desc: 'Si la tierra está seca, se abre el riego; si ya hay agua, se queda cerrado.' },
+  { paso: 'Paso 3', img: '/assets/paso3-control.jpg', titulo: 'Te avisa por Telegram', desc: 'Llega un mensaje al celular: "regando", "todo bien" o "revisa el terreno".' },
+  { paso: 'Paso 4', img: '/assets/hero-agro.jpg', cta: true, titulo: 'Controlas desde el celular', desc: 'Revisas tu terreno y mandas a regar tú mismo, estés donde estés.' },
+];
+
+export const BENEFICIOS = [
+  { titulo: 'Ahorro de agua', desc: 'Riegas solo lo que la planta necesita. Ni una gota de más.', icon: 'water_drop' },
+  { titulo: 'Menos trabajo manual', desc: 'Se acabó el madrugar a abrir llaves. El sistema riega por ti.', icon: 'schedule' },
+  { titulo: 'Mejores cosechas', desc: 'La tierra siempre en su punto: plantas más sanas y mejor producción.', icon: 'eco' },
+  { titulo: 'Tranquilidad', desc: 'Sabes que tu cultivo está cuidado, aunque no estés en el terreno.', icon: 'shield' },
+];
+
+export const CONTACTO = {
+  ubicacion: 'Malacatos y Taxiche, Loja — Ecuador',
+};
