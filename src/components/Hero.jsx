@@ -83,7 +83,7 @@ export default function Hero() {
         <Fade in timeout={700}>
           <Box sx={{ transform: { xs: 'translateY(-16px)', md: 'translateY(-56px)' } }}>
             <Typography sx={{ fontSize: 13, fontWeight: 700, letterSpacing: '.18em', textTransform: 'uppercase', color: 'accent.main', mb: 2 }}>
-              Sistema IoT Nivel 3
+              Sistema 
             </Typography>
             <Typography
               component="h1"
@@ -98,7 +98,7 @@ export default function Hero() {
                 textShadow: '0 10px 44px rgba(0,0,0,.5)',
               }}
             >
-              RIEGA
+ Riego IOT
             </Typography>
             <Typography sx={{ fontSize: { xs: 15, md: 20 }, lineHeight: 1.5, color: 'rgba(255,255,255,.92)', maxWidth: 620, mx: 'auto', mt: 3 }}>
               Sistema de riego inteligente que cuida tu tierra: riega justo lo necesario, sin que tengas que
